@@ -20,7 +20,7 @@
     "dev": "quasar dev",
     "build": "quasar build",
     "typecheck": "vue-tsc --noEmit",
-    "postinstall": "quasar prepare --silent"
+    "postinstall": "quasar prepare --loglevel=error"
   },
   "dependencies": {
     "@quasar/extras": "^2.1.0",
