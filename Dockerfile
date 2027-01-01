@@ -1,9 +1,9 @@
 FROM node:24-alpine AS build
 
 WORKDIR /app
-COPY package*.json quasar.config.ts .
-RUN npm ci
+# COPY package*.json quasar.config.ts .
 COPY . .
+RUN npm ci
 RUN npx quasar build
 
 
